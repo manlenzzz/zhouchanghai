@@ -43,9 +43,9 @@ redirect_from:
       </p>
 
       <div class="hero-actions">
-        <a class="home-button home-button--primary" href="#selected-publications">
-          <span data-lang="en">Selected Publications</span>
-          <span data-lang="zh">代表性论文</span>
+        <a class="home-button home-button--primary" href="#publications">
+          <span data-lang="en">Publications</span>
+          <span data-lang="zh">论文列表</span>
         </a>
         <a class="home-button" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>
         <a class="home-button" href="https://github.com/manlenzzz" target="_blank" rel="noopener">GitHub</a>
@@ -129,108 +129,18 @@ redirect_from:
     </div>
   </section>
 
-  <section class="homepage-section" id="selected-publications">
+  <section class="homepage-section" id="publications">
     <div class="section-heading">
-      <p class="section-kicker" data-lang="en">Selected Publications</p>
-      <p class="section-kicker" data-lang="zh">代表性论文</p>
-      <h2 data-lang="en">A recent research line from compression to efficient adaptation.</h2>
-      <h2 data-lang="zh">从模型压缩延伸到高效适配的一条近期研究线索。</h2>
-      <p data-lang="en">
-        The papers below reflect my recent focus on large language model efficiency, especially the connection between structured compression,
-        post-compression adaptation, and practical deployment constraints.
-      </p>
-      <p data-lang="zh">
-        下面这些工作集中体现了我近期围绕大语言模型高效化的研究，尤其关注结构化压缩、压缩后适配与真实部署约束之间的联系。
-      </p>
-    </div>
-
-    <div class="publication-grid">
-      <article class="pub-card pub-card--featured">
-        <div class="pub-card-top">
-          <span class="pub-venue">ICLR 2026</span>
-          <span class="pub-year">2026</span>
-        </div>
-        <h3>Large Language Model Compression with Global Rank and Sparsity Optimization</h3>
-        <p data-lang="en">A unified view of rank allocation and sparsity budgeting for compressing large language models under practical resource constraints.</p>
-        <p data-lang="zh">从统一视角联合考虑秩分配与稀疏预算，在实际资源约束下进行大语言模型压缩。</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2505.03801" target="_blank" rel="noopener">arXiv</a>
-        </div>
-      </article>
-
-      <article class="pub-card">
-        <div class="pub-card-top">
-          <span class="pub-venue">NAACL 2025</span>
-          <span class="pub-year">2025</span>
-        </div>
-        <h3>QPruner: Probabilistic Decision Quantization for Structured Pruning in Large Language Models</h3>
-        <p data-lang="en">Explores structured pruning decisions through probabilistic quantization for deployment-oriented large language model compression.</p>
-        <p data-lang="zh">通过概率量化建模结构化剪枝决策，面向实际部署场景探索大语言模型压缩方法。</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2412.11629" target="_blank" rel="noopener">arXiv</a>
-        </div>
-      </article>
-
-      <article class="pub-card">
-        <div class="pub-card-top">
-          <span class="pub-venue">Information Processing &amp; Management</span>
-          <span class="pub-year">2026</span>
-        </div>
-        <h3>LaRA: Layer-wise rank allocation for efficient fine-tuning of pruned large language models</h3>
-        <p data-lang="en">Shows how pruning and adaptation can be better co-designed through layer-wise rank allocation after compression.</p>
-        <p data-lang="zh">通过层级秩分配把剪枝与后续适配更紧密地结合起来，提升压缩后模型的微调效率。</p>
-      </article>
-
-      <article class="pub-card">
-        <div class="pub-card-top">
-          <span class="pub-venue">arXiv</span>
-          <span class="pub-year">2026</span>
-        </div>
-        <h3>AutoQRA: Joint Optimization of Mixed-Precision Quantization and Low-rank Adapters for Efficient LLM Fine-Tuning</h3>
-        <p data-lang="en">Unifies mixed-precision quantization and low-rank adapters in a single optimization framework for efficient fine-tuning.</p>
-        <p data-lang="zh">将混合精度量化与低秩适配器纳入同一个优化框架，提升大模型高效微调能力。</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2602.22268" target="_blank" rel="noopener">arXiv</a>
-        </div>
-      </article>
-
-      <article class="pub-card">
-        <div class="pub-card-top">
-          <span class="pub-venue">arXiv</span>
-          <span class="pub-year">2026</span>
-        </div>
-        <h3>Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies</h3>
-        <p data-lang="en">Studies how mixed-precision fine-tuning can better preserve model fidelity while retaining adaptation flexibility.</p>
-        <p data-lang="zh">研究混合精度微调如何在保持模型原有能力的同时维持足够的适配灵活性。</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2505.03802" target="_blank" rel="noopener">arXiv</a>
-        </div>
-      </article>
-
-      <article class="pub-card">
-        <div class="pub-card-top">
-          <span class="pub-venue">ICML 2025</span>
-          <span class="pub-year">2025</span>
-        </div>
-        <h3>BSLoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing</h3>
-        <p data-lang="en">Further reduces LoRA overhead by introducing sharing mechanisms across and within layers.</p>
-        <p data-lang="zh">通过层内与层间共享机制进一步降低 LoRA 的参数与计算开销。</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="homepage-section" id="full-publications">
-    <div class="section-heading">
-      <p class="section-kicker" data-lang="en">Full Publications</p>
+      <p class="section-kicker" data-lang="en">Publications</p>
       <p class="section-kicker" data-lang="zh">论文列表</p>
       <h2 data-lang="en">A manually curated publication list.</h2>
       <h2 data-lang="zh">手动维护的论文列表。</h2>
       <p data-lang="en">
-        This page currently foregrounds my recent work on efficient LLMs. For the broader and most up-to-date publication list,
-        please also visit my Google Scholar profile.
+        The list below covers my recent work around large language model compression, parameter-efficient adaptation, and adaptive inference.
+        For the most up-to-date version, please also see my Google Scholar profile.
       </p>
       <p data-lang="zh">
-        当前页面重点展示我近期在大模型高效化方向上的论文；更完整、也更实时的论文列表请参考我的 Google Scholar 页面。
+        下面是我近期围绕大语言模型压缩、参数高效适配与自适应推理的论文。最新与最完整的版本也可参考我的 Google Scholar 页面。
       </p>
     </div>
 
@@ -240,22 +150,60 @@ redirect_from:
         <ul class="publication-list">
           <li>
             <span class="pub-title">Large Language Model Compression with Global Rank and Sparsity Optimization</span>
-            <span class="pub-meta">ICLR 2026</span>
+            <span class="pub-meta">ICLR 2026 · CCF-A · First author</span>
+            <span class="pub-desc" data-lang="en">A two-stage LLM compression method that jointly optimizes low-rank and sparse components across layers, better handling their interaction and preserving accuracy under stronger compression.</span>
+            <span class="pub-desc" data-lang="zh">提出两阶段 LLM 压缩方法，全局联合优化各层低秩与稀疏组件，更好处理低秩与稀疏之间的交互，在更强压缩下保持模型精度。</span>
             <span class="pub-links-inline"><a href="https://arxiv.org/abs/2505.03801" target="_blank" rel="noopener">arXiv</a></span>
           </li>
           <li>
-            <span class="pub-title">LaRA: Layer-wise rank allocation for efficient fine-tuning of pruned large language models</span>
-            <span class="pub-meta">Information Processing &amp; Management, 2026</span>
+            <span class="pub-title">Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies</span>
+            <span class="pub-meta">ACL 2026 · CCF-A · First author</span>
+            <span class="pub-desc" data-lang="en">Proposes QR-Adaptor, which jointly allocates per-layer quantization bitwidth and LoRA rank guided by linguistic hierarchies, approaching the 16-bit baseline under a 4-bit budget.</span>
+            <span class="pub-desc" data-lang="zh">提出 QR-Adaptor，从语言层级出发联合分配各层量化位宽与 LoRA 秩，在 4-bit 预算下接近 16-bit 基线。</span>
+            <span class="pub-links-inline"><a href="https://arxiv.org/abs/2505.03802" target="_blank" rel="noopener">arXiv</a></span>
+          </li>
+          <li>
+            <span class="pub-title">Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution</span>
+            <span class="pub-meta">ACL 2026 · CCF-A · Co-first author</span>
+            <span class="pub-desc" data-lang="en">A dynamic low-rank substitution inference framework where attention and FFN adaptively choose full, low-rank, or skip paths per token, combined with a hybrid KV cache to cut FLOPs.</span>
+            <span class="pub-desc" data-lang="zh">提出动态低秩替代推理框架，使 attention 和 FFN 按 token 自适应选择全参、低秩或跳过路径，并结合混合 KV Cache 降低 FLOPs。</span>
           </li>
           <li>
             <span class="pub-title">AutoQRA: Joint Optimization of Mixed-Precision Quantization and Low-rank Adapters for Efficient LLM Fine-Tuning</span>
-            <span class="pub-meta">arXiv 2026</span>
+            <span class="pub-meta">ICML 2026 · CCF-A · First author</span>
+            <span class="pub-desc" data-lang="en">Jointly optimizes per-layer bitwidth and LoRA rank for mixed-precision fine-tuning, combining multi-fidelity evolutionary search with trust-region Bayesian optimization to approach full-precision quality.</span>
+            <span class="pub-desc" data-lang="zh">在混合量化微调中联合优化每层位宽与 LoRA 秩，结合多保真进化搜索与信赖域贝叶斯优化逼近全精度性能。</span>
             <span class="pub-links-inline"><a href="https://arxiv.org/abs/2602.22268" target="_blank" rel="noopener">arXiv</a></span>
           </li>
           <li>
-            <span class="pub-title">Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies</span>
-            <span class="pub-meta">arXiv 2026</span>
-            <span class="pub-links-inline"><a href="https://arxiv.org/abs/2505.03802" target="_blank" rel="noopener">arXiv</a></span>
+            <span class="pub-title">CoRE: A Fine-Grained Code Reasoning Benchmark Beyond Output Prediction</span>
+            <span class="pub-meta">ACL 2026 · CCF-A</span>
+            <span class="pub-desc" data-lang="en">A fine-grained code reasoning benchmark that evaluates LLMs along implementation invariance and procedural transparency, exposing "surface execution" behaviors in code tasks.</span>
+            <span class="pub-desc" data-lang="zh">提出细粒度代码推理评测基准，从实现不变性与过程透明性评估 LLM，揭示模型在代码任务中的“表面执行”问题。</span>
+          </li>
+          <li>
+            <span class="pub-title">Making Activation Sparsity Executable in Grouped Low-Bit LLMs</span>
+            <span class="pub-meta">NeurIPS 2026 (under review) · CCF-A · First author</span>
+            <span class="pub-desc" data-lang="en">A group-aligned sparse decoding method combining calibration-based sparsity planning, online residual selection, and fused low-bit kernels, delivering up to 1.8× end-to-end decode throughput on Qwen3/Llama-3.1.</span>
+            <span class="pub-desc" data-lang="zh">提出组对齐稀疏解码方法，结合校准式稀疏规划、在线残差选择与融合低比特算子，使激活稀疏在分组量化模型上可执行；在 Qwen3/Llama-3.1 上端到端 decode 吞吐最高提升 1.8×。</span>
+          </li>
+          <li>
+            <span class="pub-title">LaRA: Layer-wise Rank Allocation for Efficient Fine-Tuning of Pruned Large Language Models</span>
+            <span class="pub-meta">Information Processing &amp; Management · SCI Q1 (top) · Second author</span>
+            <span class="pub-desc" data-lang="en">Allocates fine-tuning parameters across layers of pruned models, recovering performance more effectively while keeping training efficient.</span>
+            <span class="pub-desc" data-lang="zh">合理调配剪枝模型各层的微调参数，在保证高效训练的同时更好地恢复模型性能。</span>
+          </li>
+          <li>
+            <span class="pub-title">SoulX-FlashHead: Oracle-guided Generation of Infinite Real-time Streaming Talking Heads</span>
+            <span class="pub-meta">Technical Report · Core contributor</span>
+            <span class="pub-desc" data-lang="en">A unified 1.3B real-time streaming talking-head framework that uses Oracle-guided bidirectional distillation to mitigate long-sequence drift; the Lite variant runs at 96 FPS on a 4090.</span>
+            <span class="pub-desc" data-lang="zh">参与统一 1.3B 实时流式数字人生成框架，利用 Oracle-guided 双向蒸馏缓解长序列漂移，Lite 版在 4090 上达到 96 FPS。</span>
+          </li>
+          <li>
+            <span class="pub-title">MinT: Managed Infrastructure for Training and Serving Millions of LLMs</span>
+            <span class="pub-meta">Technical Report · Core contributor</span>
+            <span class="pub-desc" data-lang="en">An LLM fine-tuning and deployment management system that supports training, serving, exporting, and rollback for large base models and LoRA adapters at scale.</span>
+            <span class="pub-desc" data-lang="zh">参与大模型微调与部署管理系统设计，支持大规模 base model 与 LoRA adapter 的训练、服务、导出和回滚流程。</span>
           </li>
         </ul>
       </div>
@@ -264,13 +212,35 @@ redirect_from:
         <h3>2025</h3>
         <ul class="publication-list">
           <li>
+            <span class="pub-title">Dynamic Operator Optimization for Efficient Multi-Tenant LoRA Model Serving</span>
+            <span class="pub-meta">AAAI 2025 · CCF-A · First author</span>
+            <span class="pub-desc" data-lang="en">A dynamic operator selection and scheduling method for multi-tenant LoRA serving, improving online inference throughput and reducing serving latency.</span>
+            <span class="pub-desc" data-lang="zh">面向多租户 LoRA 服务，提出动态算子选择与调度方法，提升在线推理吞吐并降低服务时延。</span>
+          </li>
+          <li>
+            <span class="pub-title">RankAdaptor: Hierarchical Dynamic Low-Rank Adaptation for Structural Pruned LLMs</span>
+            <span class="pub-meta">NAACL 2025 · CCF-B · First author</span>
+            <span class="pub-desc" data-lang="en">Hierarchical rank allocation and performance modeling for structurally pruned LLMs, enabling more efficient low-rank fine-tuning.</span>
+            <span class="pub-desc" data-lang="zh">针对结构化剪枝 LLM，提出分层 rank 分配与性能建模方法，实现更高效的低秩微调。</span>
+          </li>
+          <li>
             <span class="pub-title">QPruner: Probabilistic Decision Quantization for Structured Pruning in Large Language Models</span>
-            <span class="pub-meta">NAACL 2025</span>
+            <span class="pub-meta">NAACL 2025 · CCF-B · First author</span>
+            <span class="pub-desc" data-lang="en">A probabilistic decision quantization strategy for structurally pruned LLMs, achieving a better trade-off between compression ratio and accuracy.</span>
+            <span class="pub-desc" data-lang="zh">提出面向结构化剪枝模型的概率决策量化策略，在压缩率与模型精度之间取得更优平衡。</span>
             <span class="pub-links-inline"><a href="https://arxiv.org/abs/2412.11629" target="_blank" rel="noopener">arXiv</a></span>
           </li>
           <li>
             <span class="pub-title">BSLoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing</span>
-            <span class="pub-meta">ICML 2025</span>
+            <span class="pub-meta">ICML 2025 · CCF-A · Second author</span>
+            <span class="pub-desc" data-lang="en">Improves LoRA through intra-layer and inter-layer parameter sharing, further reducing fine-tuning parameters while preserving performance.</span>
+            <span class="pub-desc" data-lang="zh">通过层内与层间参数共享改进 LoRA 结构，在保持性能的同时进一步减少微调参数量。</span>
+          </li>
+          <li>
+            <span class="pub-title">Enhancing Object Coherence in Layout-to-Image Synthesis</span>
+            <span class="pub-meta">ICME 2025 · CCF-B · Second author</span>
+            <span class="pub-desc" data-lang="en">A diffusion-based layout-to-image framework combining global semantic fusion (GSF) and self-similarity coherence attention (SCA), improving object semantic and physical coherence.</span>
+            <span class="pub-desc" data-lang="zh">结合全局语义融合（GSF）与自相似一致性注意力（SCA）的扩散式布局生成框架，提升对象语义与物理一致性。</span>
           </li>
         </ul>
       </div>
