@@ -1,8 +1,8 @@
 # Site Settings
 title                    : "Changhai Zhou"
 description              : "Changhai Zhou | Efficient LLMs, Compression, and Adaptive Inference"
-repository               : "manlenzzz/zhouchanghai"
-url                      : "https://manlenzzz.github.io"
+repository               : "changhaizhou98/zhouchanghai"
+url                      : "https://changhaizhou98.github.io"
 baseurl                  : "/zhouchanghai"
 google_scholar_stats_use_cdn : False
 
@@ -29,7 +29,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "manlenzzz"
+  github           : "changhaizhou98"
   google_plus      :
   keybase          :
   instagram        :

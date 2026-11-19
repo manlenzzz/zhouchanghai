@@ -3,20 +3,21 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REDIRECT_URL = "https://manlenzzz.github.io/"
+REDIRECT_URL = "https://changhaizhou98.github.io/"
 
 
 class RedirectSiteTest(unittest.TestCase):
     def test_root_index_redirects_to_main_homepage(self):
         index = (ROOT / "index.html").read_text()
-        self.assertIn(REDIRECT_URL, index)
-        self.assertIn('http-equiv="refresh"', index)
-        self.assertIn('window.location.replace', index)
+        self.assertIn(f'http-equiv="refresh" content="0; url={REDIRECT_URL}"', index)
+        self.assertIn(f'rel="canonical" href="{REDIRECT_URL}"', index)
+        self.assertIn(f"window.location.replace('{REDIRECT_URL}')", index)
+        self.assertIn(f'<a href="{REDIRECT_URL}">', index)
 
     def test_readme_explains_redirect_repository(self):
         readme = (ROOT / "README.md").read_text()
         self.assertIn('redirect', readme.lower())
-        self.assertIn(REDIRECT_URL, readme)
+        self.assertIn(f']({REDIRECT_URL})', readme)
 
     def test_archived_homepage_moves_off_root_path(self):
         about = (ROOT / '_pages' / 'about.md').read_text()
